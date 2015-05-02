@@ -5,3 +5,9 @@ How to download and setup this project
 cd to working directory:
 
 `composer update`
+
+;; Extensions
+
+Install PHP debug extensions in Mozilla Firefox:
+  1. Firebug
+  2. FirePHP
