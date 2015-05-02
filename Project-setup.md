@@ -6,10 +6,12 @@ cd to working directory:
 
 `composer update`
 
-Extensions
+Extensions and debug
 ----------
 
 Install PHP debug extensions in Mozilla Firefox:
 
     1. Firebug
     2. FirePHP
+
+`php artisan tinker --env=local` // see [PsySH](http://psysh.org)
