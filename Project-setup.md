@@ -16,4 +16,4 @@ Install PHP debug extensions in Mozilla Firefox:
 
 `php artisan tinker --env=local` // debug mode, see [PsySH](http://psysh.org)
 
-Install [laravel-debugbar](https://github.com/barryvdh/laravel-debugbar) (Laravel debugger)
+Install debugger [laravel-debugbar](https://github.com/barryvdh/laravel-debugbar).
