@@ -10,5 +10,5 @@ Extensions
 ----------
 
 Install PHP debug extensions in Mozilla Firefox:
-  1. Firebug
-  2. FirePHP
+    1. Firebug
+    2. FirePHP
