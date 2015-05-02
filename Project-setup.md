@@ -6,7 +6,8 @@ cd to working directory:
 
 `composer update`
 
-;; Extensions
+Extensions
+----------
 
 Install PHP debug extensions in Mozilla Firefox:
   1. Firebug
