@@ -21,6 +21,8 @@ Install debugger [laravel-debugbar](https://github.com/barryvdh/laravel-debugbar
 Code autocomplete
 -----------------
 
-See [Laravel IDE Helper Generator](http://habrahabr.ru/post/225627/) (in Russian)
-
 Note: You do need [CodeIntel](https://packagecontrol.io/packages/SublimeCodeIntel) for Sublime Text editor.
+
+See [Laravel IDE Helper Generator](http://habrahabr.ru/post/225627/) (in Russian), [laravel-ide-helper](https://github.com/barryvdh/laravel-ide-helper) (GitHub in English).
+
+composer require barryvdh/laravel-ide-helper
