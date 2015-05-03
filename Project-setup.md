@@ -22,3 +22,5 @@ Code autocomplete
 -----------------
 
 See [Laravel IDE Helper Generator](http://habrahabr.ru/post/225627/) (in Russian)
+
+Note: You do need (CodeIntel)[https://packagecontrol.io/packages/SublimeCodeIntel] for Sublime Text editor.
