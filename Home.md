@@ -11,5 +11,9 @@ This wiki is the main source of documentation for **developers** working with (o
 
 
 ## Developer
+Create model:
+```
+php artisan make:model 'Models\LXPage'
+```
 
 [[Todo list]] - list of improvements and modifications to be done.
