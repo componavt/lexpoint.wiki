@@ -57,6 +57,14 @@ DB_WIKT_DATABASE_EN=enwikt
 ## eo Piwidict Wiktionary Database ##
 ```
 
+## Laravel framework file permission
+See [Laravel framework file permission - Security](https://laracasts.com/discuss/channels/general-discussion/laravel-framework-file-permission-security)
+
+```
+sudo chgrp -R www-data storage bootstrap/cache
+sudo chmod -R ug+rwx storage bootstrap/cache
+```
+
 ## Install packages
 
 ```
