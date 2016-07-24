@@ -14,11 +14,23 @@ Clone the git repository to the local folder:
 $ git clone https://github.com/componavt/lexpoint.git
 ```
 
-`composer global require "laravel/installer=~1.1"`
+## Install Laravel
+cd to working directory and install Laravel.
+```
+cd lexpoint
+composer global require "laravel/installer"
+```
 
-cd to working directory:
+## MySQL
+```
+mysql> create database lexpoint;
+```
+
 
 `composer update`
+
+
+
 
 Extensions and debug
 ----------
