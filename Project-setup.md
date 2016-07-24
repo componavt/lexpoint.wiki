@@ -34,8 +34,8 @@ USE lexpoint;
 Add users to the MySQL database. Grant privileges at database levels.
 ```
 mysql>
-CREATE USER 'lexpoint_user'@'localhost' IDENTIFIED BY 'pass1';
-GRANT ALL ON lexpoint.* TO lexpoint_user@'localhost' identified by 'pass1';
+CREATE USER 'lexpoint_user'@'localhost' IDENTIFIED BY 'secret';
+GRANT ALL ON lexpoint.* TO lexpoint_user@'localhost' identified by 'secret';
 FLUSH PRIVILEGES;
 ```
 
@@ -45,8 +45,22 @@ FLUSH PRIVILEGES;
 ## .env
 Renamed the .env.example file to .env
 
+Type passwords in the .env file: 
+```
+DB_PASSWORD=secret
+
+## Piwidict Wiktionary Database ##
+DB_WIKT_USERNAME=pw_user
+DB_WIKT_USERPASS=user_password
+DB_WIKT_DATABASE_RU=ruwikt20160210
+DB_WIKT_DATABASE_EN=enwikt
+## eo Piwidict Wiktionary Database ##
+```
 
 
+
+
+# Old section
 
 `composer update`
 
