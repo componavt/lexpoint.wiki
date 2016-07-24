@@ -1,4 +1,18 @@
-How to download and setup this project
+# How to download and setup this project
+
+## Minimum requirements
+Minimum requirements for your PHP installation are as follows:
+> PHP >= 7
+
+## Install Composer and Laravel
+See [Installing Laravel 5.2 on Ubuntu 15.10 and Apache2](http://vaguelyuseful.info/2016/02/02/installing-laravel-5-2-on-ubuntu-15-10-and-apache2/)
+
+## GitHub
+
+Clone the git repository to the local folder:
+```
+$ git clone https://github.com/componavt/lexpoint.git
+```
 
 `composer global require "laravel/installer=~1.1"`
 
