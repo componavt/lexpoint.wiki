@@ -24,9 +24,23 @@ composer global require "laravel/installer"
 See [Installation - Laravel](https://laravel.com/docs/master#installing-laravel)
 
 ## MySQL
+Open MySQL command-line and run commands:
 ```
-mysql> create database lexpoint;
+mysql>
+CREATE DATABASE lexpoint;
+USE lexpoint;
 ```
+
+Add users to the MySQL database. Grant privileges at database levels.
+```
+mysql>
+CREATE USER 'lexpoint_user'@'localhost' IDENTIFIED BY 'pass1';
+GRANT ALL ON lexpoint.* TO lexpoint_user@'localhost' identified by 'pass1';
+FLUSH PRIVILEGES;
+```
+
+> If you are using piwidict project, then install Wiktionary database, see [Getting started Piwidict
+](https://github.com/componavt/piwidict/wiki/Getting-started-Piwidict#mysql)
 
 
 `composer update`
