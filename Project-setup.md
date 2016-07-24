@@ -69,6 +69,7 @@ sudo chmod -R ug+rwx storage bootstrap/cache
 
 ```
 composer install
+php artisan migrate
 ```
 
 If you have got error:
