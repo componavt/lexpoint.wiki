@@ -42,6 +42,11 @@ FLUSH PRIVILEGES;
 > If you are using piwidict project, then install Wiktionary database, see [Getting started Piwidict
 ](https://github.com/componavt/piwidict/wiki/Getting-started-Piwidict#mysql)
 
+## .env
+Renamed the .env.example file to .env
+
+
+
 
 `composer update`
 
