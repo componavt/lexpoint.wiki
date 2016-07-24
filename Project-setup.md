@@ -21,6 +21,8 @@ cd lexpoint
 composer global require "laravel/installer"
 ```
 
+See [Installation - Laravel](https://laravel.com/docs/master#installing-laravel)
+
 ## MySQL
 ```
 mysql> create database lexpoint;
