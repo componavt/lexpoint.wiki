@@ -65,6 +65,7 @@ composer install
 
 If you have got error:
 > requires ext-curl * -> the requested PHP extension curl is missing from your system
+
 then:
 ```
 sudo apt-get install php-curl
