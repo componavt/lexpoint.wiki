@@ -5,7 +5,9 @@ Minimum requirements for your PHP installation are as follows:
 > PHP >= 7
 
 ## Install Composer and Laravel
-See [Installing Laravel 5.2 on Ubuntu 15.10 and Apache2](http://vaguelyuseful.info/2016/02/02/installing-laravel-5-2-on-ubuntu-15-10-and-apache2/)
+See 
+* [Installing Laravel 5.2 on Ubuntu 15.10 and Apache2](http://vaguelyuseful.info/2016/02/02/installing-laravel-5-2-on-ubuntu-15-10-and-apache2/)
+* [How To Set Up Apache Virtual Hosts on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-16-04)
 
 ## GitHub
 
@@ -55,7 +57,17 @@ DB_WIKT_USERPASS=user_password
 DB_WIKT_DATABASE_RU=ruwikt20160210
 DB_WIKT_DATABASE_EN=enwikt
 ## eo Piwidict Wiktionary Database ##
+
+## OAuth Socialite
+GITHUB_CLIENT=github_client_id
+GITHUB_SECRET=github_client_secret
+GITHUB_URL=github_callback_url
+GOOGLE_CLIENT=google_client_id
+GOOGLE_SECRET=google_client_secret
+GOOGLE_URL=google_callback_url
+## eo OAuth Socialite
 ```
+
 
 ## Install packages
 
