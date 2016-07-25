@@ -25,9 +25,14 @@ laravel new lexpoint
 
 ## GitHub
 
-Clone the git repository to the created 'lexpoint' folder:
+Clone the git repository to the created 'lexpoint-git' folder:
 ```
 $ git clone https://github.com/componavt/lexpoint.git
+```
+
+Copy all files from Git to the new lexpoint folder:
+```
+$ cp -a lexpoint-git/. lexpoint-local/
 ```
 
 ## MySQL
