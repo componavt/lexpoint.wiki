@@ -32,7 +32,7 @@ $ git clone https://github.com/componavt/lexpoint.git lexpoint-git
 
 Copy all files from Git to the new lexpoint folder:
 ```
-$ cp -a lexpoint-git/. lexpoint-local/
+$ cp -a lexpoint-git/. lexpoint/
 ```
 
 ## MySQL
