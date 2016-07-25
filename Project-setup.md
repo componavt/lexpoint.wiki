@@ -9,21 +9,26 @@ See
 * [Installing Laravel 5.2 on Ubuntu 15.10 and Apache2](http://vaguelyuseful.info/2016/02/02/installing-laravel-5-2-on-ubuntu-15-10-and-apache2/)
 * [How To Set Up Apache Virtual Hosts on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-16-04)
 
-## GitHub
-
-Clone the git repository to the local folder:
-```
-$ git clone https://github.com/componavt/lexpoint.git
-```
-
 ## Install Laravel
-cd to working directory and install Laravel.
+See [Installation - Laravel](https://laravel.com/docs/master#installing-laravel)
+
+Download the Laravel installer using Composer:
 ```
-cd lexpoint
 composer global require "laravel/installer"
 ```
 
-See [Installation - Laravel](https://laravel.com/docs/master#installing-laravel)
+Create an empty project:
+```
+laravel new lexpoint
+```
+
+
+## GitHub
+
+Clone the git repository to the created 'lexpoint' folder:
+```
+$ git clone https://github.com/componavt/lexpoint.git
+```
 
 ## MySQL
 Open MySQL command-line and run commands:
