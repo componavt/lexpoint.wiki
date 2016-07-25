@@ -1,4 +1,4 @@
-# How to download and setup this project
+How to download and setup this project.
 
 ## Minimum requirements
 Minimum requirements for your PHP installation are as follows:
