@@ -35,6 +35,11 @@ Copy all files from Git to the new lexpoint folder:
 $ cp -a lexpoint-git/. lexpoint/
 ```
 
+Remove the folder `lexpoint-git`:
+```
+rm -rf lexpoint-git
+```
+
 ## MySQL
 Open MySQL command-line and run commands:
 ```
