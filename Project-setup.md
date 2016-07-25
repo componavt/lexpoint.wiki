@@ -6,6 +6,7 @@ Minimum requirements for your PHP installation are as follows:
 
 ## Install Composer and Laravel
 See 
+* [Installing laravel on existing project](http://stackoverflow.com/a/25611010)
 * [Installing Laravel 5.2 on Ubuntu 15.10 and Apache2](http://vaguelyuseful.info/2016/02/02/installing-laravel-5-2-on-ubuntu-15-10-and-apache2/)
 * [How To Set Up Apache Virtual Hosts on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-16-04)
 
