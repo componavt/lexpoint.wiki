@@ -54,7 +54,7 @@ Add users to the MySQL database. Grant privileges at database levels.
 mysql>
 CREATE USER 'lexpoint_user'@'localhost' IDENTIFIED BY 'secret';
 GRANT ALL ON lexpoint.* TO lexpoint_user@'localhost' identified by 'secret';
-(or change password: SET PASSWORD FOR 'lexpoint_user'@'localhost' = PASSWORD('new password');)
+Or change password: SET PASSWORD FOR 'lexpoint_user'@'localhost' = PASSWORD('new password');
 FLUSH PRIVILEGES;
 ```
 
