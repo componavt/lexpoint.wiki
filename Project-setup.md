@@ -10,6 +10,24 @@ See
 * [Installing Laravel 5.2 on Ubuntu 15.10 and Apache2](http://vaguelyuseful.info/2016/02/02/installing-laravel-5-2-on-ubuntu-15-10-and-apache2/)
 * [How To Set Up Apache Virtual Hosts on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-16-04)
 
+
+### Installation tips
+
+```
+composer install
+php artisan migrate
+```
+
+If you have got error:
+> requires ext-curl * -> the requested PHP extension curl is missing from your system
+
+then:
+```
+sudo apt-get install php-curl
+```
+
+
+
 ## Install Laravel
 See [Installation - Laravel](https://laravel.com/docs/master#installing-laravel)
 
@@ -40,6 +58,18 @@ Remove the folder `lexpoint-git`:
 ```
 rm -rf lexpoint-git
 ```
+
+
+## Laravel framework file permission
+
+See [Laravel framework file permission - Security](https://laracasts.com/discuss/channels/general-discussion/laravel-framework-file-permission-security)
+
+```
+sudo chgrp -R www-data storage bootstrap/cache
+sudo chmod -R ug+rwx storage bootstrap/cache
+```
+
+
 
 ## MySQL
 Open MySQL command-line and run commands:
@@ -90,38 +120,10 @@ GOOGLE_URL=google_callback_url
 ```
 
 
-## Install packages
-
-```
-composer install
-php artisan migrate
-```
-
-If you have got error:
-> requires ext-curl * -> the requested PHP extension curl is missing from your system
-
-then:
-```
-sudo apt-get install php-curl
-```
-
-## Laravel framework file permission
-
-See [Laravel framework file permission - Security](https://laracasts.com/discuss/channels/general-discussion/laravel-framework-file-permission-security)
-
-```
-sudo chgrp -R www-data storage bootstrap/cache
-sudo chmod -R ug+rwx storage bootstrap/cache
-```
-
 
 
 
 # Old section
-
-`composer update`
-
-
 
 
 Extensions and debug
