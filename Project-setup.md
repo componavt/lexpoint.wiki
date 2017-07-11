@@ -9,7 +9,8 @@ See
 * [Installing laravel on existing project](http://stackoverflow.com/a/25611010)
 * [Installing Laravel 5.2 on Ubuntu 15.10 and Apache2](http://vaguelyuseful.info/2016/02/02/installing-laravel-5-2-on-ubuntu-15-10-and-apache2/)
 * [How To Set Up Apache Virtual Hosts on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-16-04)
-* [Install PHP Composer](https://www.1and1.com/cloud-community/learn/application/php/install-and-use-php-composer-on-ubuntu-1604/) - Ubuntu 16.04
+* [Install PHP Composer](https://www.1and1.com/cloud-community/learn/application/php/install-and-use-php-composer-on-ubuntu-1604/) ‒ Ubuntu 16.04
+* [Getting started Dictorpus](https://github.com/componavt/dictorpus/wiki/Getting-started-Dictorpus) ‒ about Laravel installation
 
 When Apache2 is installed, then [enable mod_rewrite](https://www.digitalocean.com/community/tutorials/how-to-set-up-mod_rewrite-for-apache-on-ubuntu-14-04):
 ```
